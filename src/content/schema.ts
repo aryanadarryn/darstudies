@@ -153,6 +153,28 @@ export const SubtopicNoteSchema = z.object({
   example: z.object({ question: LangSchema, answer: LangSchema }).optional(),
   tip: LangSchema.optional(),
 })
+// ---- Picture Library (content/gallery/gallery.json) — illustrated entries shared by all forms ----
+export const GALLERY_CATEGORIES = ['chemical', 'radioactive', 'cell', 'microbe', 'bone', 'organ'] as const
+export const GalleryEntrySchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  category: z.enum(GALLERY_CATEGORIES),
+  name: LangSchema,
+  /** Chemical formula or nuclide symbol, shown under the name. */
+  formula: z.string().optional(),
+  /** Subjects whose pages link to this entry. */
+  subjects: z.array(SubjectIdSchema).min(1),
+  image: z.object({ src: NoteImageSchema.shape.src, credit: z.string().min(1), sourceUrl: z.string().url().optional() }),
+  summary: LangSchema,
+  facts: z.array(z.object({ label: LangSchema, value: LangSchema })).min(1),
+  /** How it forms (chemicals), where it comes from (radioactive), or how it works (living things). */
+  formed: LangSchema,
+  uses: z.array(LangSchema).min(1),
+  safety: LangSchema.optional(),
+  funFact: LangSchema.optional(),
+})
+export type GalleryEntry = z.infer<typeof GalleryEntrySchema>
+export type GalleryCategory = (typeof GALLERY_CATEGORIES)[number]
+
 export const NotesFileSchema = z.object({
   chapterId: z.string(),
   reviewed: z.boolean(),

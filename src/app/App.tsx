@@ -18,6 +18,8 @@ const Learn = lazy(() => import('../pages/Learn'))
 const SubjectPage = lazy(() => import('../pages/SubjectPage'))
 const ChapterPage = lazy(() => import('../pages/ChapterPage'))
 const SubtopicPage = lazy(() => import('../pages/SubtopicPage'))
+const GalleryPage = lazy(() => import('../pages/GalleryPage'))
+const GalleryEntryPage = lazy(() => import('../pages/GalleryEntryPage'))
 const Practice = lazy(() => import('../pages/Practice'))
 const QuizPage = lazy(() => import('../pages/QuizPage'))
 const Flashcards = lazy(() => import('../pages/Flashcards'))
@@ -93,6 +95,8 @@ export default function App() {
           <Route element={<Layout />}>
             <Route index element={<Today />} />
             <Route path="learn" element={<Learn />} />
+            <Route path="learn/gallery" element={<GalleryPage />} />
+            <Route path="learn/gallery/:entryId" element={<GalleryEntryPage />} />
             <Route path="learn/:subjectId" element={<SubjectPage />} />
             <Route path="learn/:subjectId/:chapterId" element={<ChapterPage />} />
             <Route path="learn/:subjectId/:chapterId/:subtopicId" element={<SubtopicPage />} />

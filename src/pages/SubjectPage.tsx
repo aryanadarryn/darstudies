@@ -9,6 +9,7 @@ import { useMastery } from '../lib/hooks'
 import { SUBJECT_EMOJI } from './Learn'
 import { useCan } from '../auth/account'
 import { LockBadge } from '../auth/Locked'
+import { GALLERY_SUBJECTS } from '../content/gallery'
 
 export default function SubjectPage() {
   const { subjectId } = useParams()
@@ -24,6 +25,13 @@ export default function SubjectPage() {
   return (
     <div>
       <PageHeader back="/learn" title={`${SUBJECT_EMOJI[subject.id]} ${L(subject.name)}`} subtitle={L2(subject.name)} />
+      {GALLERY_SUBJECTS.has(subject.id) && (
+        <Link to={`/learn/gallery?subject=${subject.id}`} className="card mb-3 flex items-center gap-3 !py-3 transition active:scale-[.99]">
+          <span className="text-2xl" aria-hidden>🖼️</span>
+          <span className="flex-1 font-semibold">{t('gal.openSubject')}</span>
+          <span className="text-xl muted" aria-hidden>›</span>
+        </Link>
+      )}
       <ul className="space-y-2">
         {subject.chapters.map((c) => {
           const theme = c.theme ? L(c.theme) : ''

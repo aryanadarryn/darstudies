@@ -57,6 +57,14 @@ export default function Learn() {
         </div>
       )}
       <TrialBanner />
+      <Link to="/learn/gallery" className="card mb-3 flex items-center gap-3 transition active:scale-[.99]">
+        <span className="text-3xl" aria-hidden>🖼️</span>
+        <div className="min-w-0 flex-1">
+          <div className="font-bold leading-tight">{t('gal.title')}</div>
+          <div className="text-xs muted">{t('gal.subtitle')}</div>
+        </div>
+        <span className="text-xl muted" aria-hidden>›</span>
+      </Link>
       <div role="tabpanel" className="grid grid-cols-2 gap-3 desk:grid-cols-3 desk:xl:grid-cols-5">
         {subjectsOf(tab).map((s) => {
           const seenCount = s.chapters.filter((c) => seen.has(c.id)).length
@@ -80,6 +88,13 @@ export default function Learn() {
             </Link>
           )
         })}
+        {tab >= 4 && (
+          <div className="card flex flex-col items-center justify-center gap-1 border-2 border-dashed border-slate-300 !bg-transparent text-center dark:border-slate-700">
+            <span className="text-3xl" aria-hidden>✨</span>
+            <div className="font-bold leading-tight">{t('learn.moreSoon')}</div>
+            <div className="text-xs muted">{t('learn.moreSoonText')}</div>
+          </div>
+        )}
       </div>
     </div>
   )
