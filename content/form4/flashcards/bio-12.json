@@ -1,20 +1,237 @@
 {
   "chapterId": "bio-12",
   "cards": [
-    { "id": "bio-12-f01", "subtopicId": "bio-12-01", "front": { "en": "Stimulus–response pathway", "bm": "Laluan rangsangan–gerak balas" }, "back": { "en": "Stimulus → receptor → afferent → CNS → efferent → effector → response", "bm": "Rangsangan → reseptor → aferen → SSP → eferen → efektor → gerak balas" } },
-    { "id": "bio-12-f02", "subtopicId": "bio-12-02", "front": { "en": "Central vs peripheral nervous system", "bm": "Sistem saraf pusat vs periferi" }, "back": { "en": "CNS: brain + spinal cord. PNS: cranial and spinal nerves", "bm": "SSP: otak + saraf tunjang. SSPe: saraf kranium dan saraf spina" } },
-    { "id": "bio-12-f03", "subtopicId": "bio-12-02", "front": { "en": "Cerebrum, cerebellum, medulla", "bm": "Serebrum, serebelum, medula" }, "back": { "en": "Cerebrum: thinking. Cerebellum: balance. Medulla: heartbeat, breathing", "bm": "Serebrum: berfikir. Serebelum: keseimbangan. Medula: degupan jantung, pernafasan" } },
-    { "id": "bio-12-f04", "subtopicId": "bio-12-03", "front": { "en": "Three types of neurones", "bm": "Tiga jenis neuron" }, "back": { "en": "Afferent (sensory), interneurone (relay), efferent (motor)", "bm": "Aferen (deria), perantaraan (geganti), eferen (motor)" } },
-    { "id": "bio-12-f05", "subtopicId": "bio-12-03", "front": { "en": "Synapse transmission", "bm": "Penghantaran sinaps" }, "back": { "en": "Impulse → vesicles release neurotransmitter → diffuses across cleft → binds receptors → new impulse", "bm": "Impuls → vesikel membebaskan neurotransmiter → meresap merentasi celah → terikat pada reseptor → impuls baharu" } },
-    { "id": "bio-12-f06", "subtopicId": "bio-12-04", "front": { "en": "Voluntary vs involuntary action", "bm": "Tindakan terkawal vs luar kawal" }, "back": { "en": "Voluntary: conscious, cerebrum. Involuntary: automatic (reflexes, heartbeat, peristalsis)", "bm": "Terkawal: sedar, serebrum. Luar kawal: automatik (refleks, degupan jantung, peristalsis)" } },
-    { "id": "bio-12-f07", "subtopicId": "bio-12-04", "front": { "en": "Reflex arc", "bm": "Arka refleks" }, "back": { "en": "Receptor → afferent → interneurone (spinal cord) → efferent → effector", "bm": "Reseptor → aferen → neuron perantaraan (saraf tunjang) → eferen → efektor" } },
-    { "id": "bio-12-f08", "subtopicId": "bio-12-05", "front": { "en": "Nervous system disorders", "bm": "Gangguan sistem saraf" }, "back": { "en": "Alzheimer's, Parkinson's, multiple sclerosis, attention deficit, damage from drug abuse", "bm": "Alzheimer, Parkinson, sklerosis berbilang, gangguan kurang daya tumpuan, kerosakan akibat penyalahgunaan dadah" } },
-    { "id": "bio-12-f09", "subtopicId": "bio-12-06", "front": { "en": "Endocrine gland", "bm": "Kelenjar endokrin" }, "back": { "en": "Ductless gland that secretes hormones directly into the blood", "bm": "Kelenjar tanpa duktus yang merembes hormon terus ke dalam darah" } },
-    { "id": "bio-12-f10", "subtopicId": "bio-12-06", "front": { "en": "Pituitary gland", "bm": "Kelenjar pituitari" }, "back": { "en": "'Master gland': growth hormone, TSH, FSH, LH, ADH", "bm": "'Kelenjar induk': hormon pertumbuhan, TSH, FSH, LH, ADH" } },
-    { "id": "bio-12-f11", "subtopicId": "bio-12-06", "front": { "en": "Nervous vs endocrine", "bm": "Saraf vs endokrin" }, "back": { "en": "Nervous: fast, short, impulses in neurones. Endocrine: slow, long-lasting, hormones in blood", "bm": "Saraf: pantas, singkat, impuls dalam neuron. Endokrin: perlahan, tahan lama, hormon dalam darah" } },
-    { "id": "bio-12-f12", "subtopicId": "bio-12-07", "front": { "en": "Hormone disorders", "bm": "Gangguan hormon" }, "back": { "en": "Diabetes mellitus (insulin), gigantism/dwarfism (growth hormone), goitre/cretinism (thyroxine)", "bm": "Diabetes melitus (insulin), gigantisme/kekerdilan (hormon pertumbuhan), goiter/kretinisme (tiroksina)" } },
-    { "id": "bio-12-f13", "subtopicId": "bio-12-03", "front": { "en": "Myelin sheath", "bm": "Salut mielin" }, "back": { "en": "Fatty layer around the axon that insulates it and speeds up impulses (they jump between nodes of Ranvier)", "bm": "Lapisan lemak di sekeliling akson yang menebat dan mempercepat impuls (impuls melompat antara nodus Ranvier)" } },
-    { "id": "bio-12-f14", "subtopicId": "bio-12-06", "front": { "en": "Thyroxine", "bm": "Tiroksina" }, "back": { "en": "Hormone from the thyroid gland that controls metabolic rate; needs iodine", "bm": "Hormon daripada kelenjar tiroid yang mengawal kadar metabolisme; memerlukan iodin" } },
-    { "id": "bio-12-f15", "subtopicId": "bio-12-06", "front": { "en": "Adrenaline", "bm": "Adrenalina" }, "back": { "en": "From the adrenal glands in \"fight or flight\": raises heart rate, breathing rate and blood glucose", "bm": "Daripada kelenjar adrenal semasa \"lawan atau lari\": meningkatkan kadar denyutan jantung, kadar pernafasan dan glukosa darah" }, "example": { "en": "Your heart pounds before a big exam or a race.", "bm": "Jantung berdebar sebelum peperiksaan besar atau perlumbaan." } }
+    {
+      "id": "bio-12-f01",
+      "subtopicId": "bio-12-01",
+      "front": {
+        "en": "Stimulus–response pathway",
+        "bm": "Laluan rangsangan–gerak balas"
+      },
+      "back": {
+        "en": "Stimulus → receptor → afferent → CNS → efferent → effector → response",
+        "bm": "Rangsangan → reseptor → neuron deria → SSP → neuron motor → efektor → gerak balas"
+      }
+    },
+    {
+      "id": "bio-12-f02",
+      "subtopicId": "bio-12-02",
+      "front": {
+        "en": "Central vs peripheral nervous system",
+        "bm": "Sistem saraf pusat vs periferi"
+      },
+      "back": {
+        "en": "CNS: brain + spinal cord. PNS: cranial and spinal nerves",
+        "bm": "SSP: otak + saraf tunjang. Sistem saraf periferi: saraf kranium dan saraf spina"
+      }
+    },
+    {
+      "id": "bio-12-f03",
+      "subtopicId": "bio-12-02",
+      "front": {
+        "en": "Cerebrum, cerebellum, medulla",
+        "bm": "Serebrum, serebelum, medula"
+      },
+      "back": {
+        "en": "Cerebrum: thinking. Cerebellum: balance. Medulla: heartbeat, breathing",
+        "bm": "Serebrum: berfikir. Serebelum: keseimbangan. Medula: denyutan jantung, pernafasan"
+      }
+    },
+    {
+      "id": "bio-12-f04",
+      "subtopicId": "bio-12-03",
+      "front": {
+        "en": "Three types of neurones",
+        "bm": "Tiga jenis neuron"
+      },
+      "back": {
+        "en": "Afferent (sensory), interneurone (relay), efferent (motor)",
+        "bm": "Neuron deria, neuron geganti, neuron motor"
+      }
+    },
+    {
+      "id": "bio-12-f05",
+      "subtopicId": "bio-12-03",
+      "front": {
+        "en": "Synapse transmission",
+        "bm": "Penghantaran sinaps"
+      },
+      "back": {
+        "en": "Impulse → vesicles release neurotransmitter → diffuses across cleft → binds receptors → new impulse",
+        "bm": "Impuls → vesikel membebaskan neurotransmiter → meresap merentasi celah → terikat pada reseptor → impuls baharu"
+      }
+    },
+    {
+      "id": "bio-12-f06",
+      "subtopicId": "bio-12-04",
+      "front": {
+        "en": "Voluntary vs involuntary action",
+        "bm": "Tindakan terkawal vs luar kawal"
+      },
+      "back": {
+        "en": "Voluntary: conscious, cerebrum. Involuntary: automatic (reflexes, heartbeat, peristalsis)",
+        "bm": "Terkawal: sedar, serebrum. Luar kawal: automatik (refleks, denyutan jantung, peristalsis)"
+      }
+    },
+    {
+      "id": "bio-12-f07",
+      "subtopicId": "bio-12-04",
+      "front": {
+        "en": "Reflex arc",
+        "bm": "Arka refleks"
+      },
+      "back": {
+        "en": "Receptor → afferent → interneurone (spinal cord) → efferent → effector",
+        "bm": "Reseptor → neuron deria → neuron geganti (saraf tunjang) → neuron motor → efektor"
+      }
+    },
+    {
+      "id": "bio-12-f08",
+      "subtopicId": "bio-12-05",
+      "front": {
+        "en": "Nervous system disorders",
+        "bm": "Gangguan sistem saraf"
+      },
+      "back": {
+        "en": "Alzheimer's, Parkinson's, multiple sclerosis, attention deficit, damage from drug abuse",
+        "bm": "Alzheimer, Parkinson, sklerosis berbilang, gangguan kurang daya tumpuan, kerosakan akibat penyalahgunaan dadah"
+      }
+    },
+    {
+      "id": "bio-12-f09",
+      "subtopicId": "bio-12-06",
+      "front": {
+        "en": "Endocrine gland",
+        "bm": "Kelenjar endokrin"
+      },
+      "back": {
+        "en": "Ductless gland that secretes hormones directly into the blood",
+        "bm": "Kelenjar tanpa duktus yang merembes hormon terus ke dalam darah"
+      }
+    },
+    {
+      "id": "bio-12-f10",
+      "subtopicId": "bio-12-06",
+      "front": {
+        "en": "Pituitary gland",
+        "bm": "Kelenjar pituitari"
+      },
+      "back": {
+        "en": "'Master gland': growth hormone, TSH, FSH, LH, ADH",
+        "bm": "'Kelenjar induk': hormon pertumbuhan, TSH, FSH, LH, ADH"
+      }
+    },
+    {
+      "id": "bio-12-f11",
+      "subtopicId": "bio-12-06",
+      "front": {
+        "en": "Nervous vs endocrine",
+        "bm": "Saraf vs endokrin"
+      },
+      "back": {
+        "en": "Nervous: fast, short, impulses in neurones. Endocrine: slow, long-lasting, hormones in blood",
+        "bm": "Saraf: pantas, singkat, impuls dalam neuron. Endokrin: perlahan, tahan lama, hormon dalam darah"
+      }
+    },
+    {
+      "id": "bio-12-f12",
+      "subtopicId": "bio-12-07",
+      "front": {
+        "en": "Hormone disorders",
+        "bm": "Gangguan hormon"
+      },
+      "back": {
+        "en": "Diabetes mellitus (insulin), gigantism/dwarfism (growth hormone), goitre/cretinism (thyroxine)",
+        "bm": "Diabetes melitus (insulin), gigantisme/kekerdilan (hormon pertumbuhan), goiter/kretinisme (tiroksina)"
+      }
+    },
+    {
+      "id": "bio-12-f13",
+      "subtopicId": "bio-12-03",
+      "front": {
+        "en": "Myelin sheath",
+        "bm": "Salut mielin"
+      },
+      "back": {
+        "en": "Fatty layer around the axon that insulates it and speeds up impulses (they jump between nodes of Ranvier)",
+        "bm": "Lapisan lemak di sekeliling akson yang menebat dan mempercepat impuls (impuls melompat antara nodus Ranvier)"
+      }
+    },
+    {
+      "id": "bio-12-f14",
+      "subtopicId": "bio-12-06",
+      "front": {
+        "en": "Thyroxine",
+        "bm": "Tiroksina"
+      },
+      "back": {
+        "en": "Hormone from the thyroid gland that controls metabolic rate; needs iodine",
+        "bm": "Hormon daripada kelenjar tiroid yang mengawal kadar metabolisme; memerlukan iodin"
+      }
+    },
+    {
+      "id": "bio-12-f15",
+      "subtopicId": "bio-12-06",
+      "front": {
+        "en": "Adrenaline",
+        "bm": "Adrenalina"
+      },
+      "back": {
+        "en": "From the adrenal glands in \"fight or flight\": raises heart rate, breathing rate and blood glucose",
+        "bm": "Daripada kelenjar adrenal semasa \"lawan atau lari\": meningkatkan kadar denyutan jantung, kadar pernafasan dan glukosa darah"
+      },
+      "example": {
+        "en": "Your heart pounds before a big exam or a race.",
+        "bm": "Jantung berdebar sebelum peperiksaan besar atau perlumbaan."
+      }
+    },
+    {
+      "id": "bio-12-f16",
+      "subtopicId": "bio-12-01",
+      "front": {
+        "en": "Six types of sensory receptor",
+        "bm": "Enam jenis reseptor deria"
+      },
+      "back": {
+        "en": "Chemo-, mechano-, photo-, thermo-, baroreceptors and nociceptors",
+        "bm": "Kemoreseptor, mekanoreseptor, fotoreseptor, termoreseptor, baroreseptor, nosiseptor"
+      }
+    },
+    {
+      "id": "bio-12-f17",
+      "subtopicId": "bio-12-03",
+      "front": {
+        "en": "Three types of neurone",
+        "bm": "Tiga jenis neuron"
+      },
+      "back": {
+        "en": "Sensory, relay, motor",
+        "bm": "Neuron deria, neuron geganti, neuron motor"
+      }
+    },
+    {
+      "id": "bio-12-f18",
+      "subtopicId": "bio-12-02",
+      "front": {
+        "en": "Somatic vs autonomic",
+        "bm": "Soma vs autonomi"
+      },
+      "back": {
+        "en": "Somatic: voluntary (skeletal muscles). Autonomic: involuntary (heart, glands, smooth muscle)",
+        "bm": "Soma: tindakan terkawal (otot rangka). Autonomi: tindakan luar kawal (jantung, kelenjar, otot licin)"
+      }
+    },
+    {
+      "id": "bio-12-f19",
+      "subtopicId": "bio-12-07",
+      "front": {
+        "en": "Growth hormone disorders",
+        "bm": "Gangguan hormon pertumbuhan"
+      },
+      "back": {
+        "en": "Excess in childhood → gigantism; deficiency → dwarfism",
+        "bm": "Berlebihan semasa kanak-kanak → kegergasian; kekurangan → kekerdilan"
+      }
+    }
   ]
 }

@@ -1,20 +1,237 @@
 {
   "chapterId": "bio-14",
   "cards": [
-    { "id": "bio-14-f01", "subtopicId": "bio-14-01", "front": { "en": "Three types of skeleton", "bm": "Tiga jenis rangka" }, "back": { "en": "Hydrostatic (earthworm), exoskeleton (insects, crabs), endoskeleton (vertebrates)", "bm": "Hidrostatik (cacing tanah), rangka luar (serangga, ketam), rangka dalam (vertebrata)" } },
-    { "id": "bio-14-f02", "subtopicId": "bio-14-01", "front": { "en": "Ecdysis", "bm": "Ekdisis" }, "back": { "en": "Moulting the exoskeleton so an arthropod can grow", "bm": "Penyalinan rangka luar supaya artropod boleh membesar" } },
-    { "id": "bio-14-f03", "subtopicId": "bio-14-02", "front": { "en": "Axial vs appendicular skeleton", "bm": "Rangka paksi vs apendikular" }, "back": { "en": "Axial: skull, vertebral column, ribs, sternum. Appendicular: limbs, pectoral and pelvic girdles", "bm": "Paksi: tengkorak, turus vertebra, rusuk, sternum. Apendikular: anggota, lengkungan pektoral dan pelvis" } },
-    { "id": "bio-14-f04", "subtopicId": "bio-14-02", "front": { "en": "Functions of the skeleton", "bm": "Fungsi rangka" }, "back": { "en": "Support, protection, movement, blood cell production, mineral storage", "bm": "Sokongan, perlindungan, pergerakan, penghasilan sel darah, simpanan mineral" } },
-    { "id": "bio-14-f05", "subtopicId": "bio-14-02", "front": { "en": "Tendon vs ligament", "bm": "Tendon vs ligamen" }, "back": { "en": "Tendon: muscle to bone, inelastic. Ligament: bone to bone, elastic", "bm": "Tendon: otot ke tulang, tidak kenyal. Ligamen: tulang ke tulang, kenyal" } },
-    { "id": "bio-14-f06", "subtopicId": "bio-14-02", "front": { "en": "Synovial joint parts", "bm": "Bahagian sendi sinovia" }, "back": { "en": "Cartilage (absorbs shock), synovial membrane, synovial fluid (lubricant), ligaments", "bm": "Rawan (serap hentakan), membran sinovia, bendalir sinovia (pelincir), ligamen" } },
-    { "id": "bio-14-f07", "subtopicId": "bio-14-02", "front": { "en": "Three types of muscle", "bm": "Tiga jenis otot" }, "back": { "en": "Skeletal (voluntary), smooth (gut walls, involuntary), cardiac (heart, never tires)", "bm": "Rangka (terkawal), licin (dinding salur, luar kawal), kardium (jantung, tidak lesu)" } },
-    { "id": "bio-14-f08", "subtopicId": "bio-14-03", "front": { "en": "Antagonistic muscles", "bm": "Otot antagonistik" }, "back": { "en": "Pairs with opposite actions; one contracts, the other relaxes (biceps/triceps)", "bm": "Pasangan dengan tindakan bertentangan; satu mengecut, satu mengendur (biseps/triseps)" } },
-    { "id": "bio-14-f09", "subtopicId": "bio-14-03", "front": { "en": "Fish locomotion", "bm": "Gerak alih ikan" }, "back": { "en": "Myotome muscles contract alternately → S-shaped body waves; fins for balance and steering", "bm": "Otot miotom mengecut berselang-seli → gelombang badan berbentuk S; sirip untuk keseimbangan dan arah" } },
-    { "id": "bio-14-f10", "subtopicId": "bio-14-04", "front": { "en": "Musculoskeletal problems", "bm": "Masalah otot rangka" }, "back": { "en": "Osteoporosis, osteoarthritis, rheumatoid arthritis, scoliosis, muscle cramp, sprain", "bm": "Osteoporosis, osteoartritis, artritis reumatoid, skoliosis, kejang otot, terseliuh" } },
-    { "id": "bio-14-f11", "subtopicId": "bio-14-04", "front": { "en": "Keeping bones healthy", "bm": "Mengekalkan tulang sihat" }, "back": { "en": "Calcium, vitamin D (sunlight), weight-bearing exercise, good posture, no smoking", "bm": "Kalsium, vitamin D (cahaya matahari), senaman menampung berat, postur baik, tidak merokok" } },
-    { "id": "bio-14-f12", "subtopicId": "bio-14-01", "front": { "en": "How an earthworm moves", "bm": "Cara cacing tanah bergerak" }, "back": { "en": "Hydrostatic skeleton: circular and longitudinal muscles squeeze fluid-filled segments; chaetae grip the soil", "bm": "Rangka hidrostatik: otot membulat dan otot memanjang menekan segmen berisi bendalir; seta mencengkam tanah" } },
-    { "id": "bio-14-f13", "subtopicId": "bio-14-02", "front": { "en": "Cartilage", "bm": "Rawan" }, "back": { "en": "Smooth, flexible tissue at the ends of bones in joints that reduces friction and absorbs shock", "bm": "Tisu licin dan fleksibel di hujung tulang pada sendi yang mengurangkan geseran dan menyerap hentakan" } },
-    { "id": "bio-14-f14", "subtopicId": "bio-14-02", "front": { "en": "Hinge vs ball-and-socket joints", "bm": "Sendi engsel vs sendi lesung" }, "back": { "en": "Hinge: moves in one plane (elbow, knee). Ball-and-socket: moves in all directions (shoulder, hip)", "bm": "Engsel: bergerak dalam satu satah (siku, lutut). Lesung: bergerak ke semua arah (bahu, pinggul)" } },
-    { "id": "bio-14-f15", "subtopicId": "bio-14-03", "front": { "en": "How the arm bends and straightens", "bm": "Cara lengan dibengkok dan diluruskan" }, "back": { "en": "Bend: biceps contracts, triceps relaxes. Straighten: triceps contracts, biceps relaxes", "bm": "Bengkok: biseps mengecut, triseps mengendur. Lurus: triseps mengecut, biseps mengendur" }, "tip": { "en": "Muscles can only pull, never push — so they work in pairs.", "bm": "Otot hanya boleh menarik, bukan menolak — jadi ia bekerja secara berpasangan." } }
+    {
+      "id": "bio-14-f01",
+      "subtopicId": "bio-14-01",
+      "front": {
+        "en": "Three types of skeleton",
+        "bm": "Tiga jenis rangka"
+      },
+      "back": {
+        "en": "Hydrostatic (earthworm), exoskeleton (insects, crabs), endoskeleton (vertebrates)",
+        "bm": "Hidrostatik (cacing tanah), rangka luar (serangga, ketam), rangka dalam (vertebrata)"
+      }
+    },
+    {
+      "id": "bio-14-f02",
+      "subtopicId": "bio-14-01",
+      "front": {
+        "en": "Ecdysis",
+        "bm": "Ekdisis"
+      },
+      "back": {
+        "en": "Moulting the exoskeleton so an arthropod can grow",
+        "bm": "Penyalinan rangka luar supaya artropod boleh membesar"
+      }
+    },
+    {
+      "id": "bio-14-f03",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Axial vs appendicular skeleton",
+        "bm": "Rangka paksi vs apendaj"
+      },
+      "back": {
+        "en": "Axial: skull, vertebral column, ribs, sternum. Appendicular: limbs, pectoral and pelvic girdles",
+        "bm": "Paksi: tengkorak, turus vertebra, rusuk, sternum. Apendaj: anggota, lengkungan pektoral dan pelvis"
+      }
+    },
+    {
+      "id": "bio-14-f04",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Functions of the skeleton",
+        "bm": "Fungsi rangka"
+      },
+      "back": {
+        "en": "Support, protection, movement, blood cell production, mineral storage",
+        "bm": "Sokongan, perlindungan, pergerakan, penghasilan sel darah, simpanan mineral"
+      }
+    },
+    {
+      "id": "bio-14-f05",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Tendon vs ligament",
+        "bm": "Tendon vs ligamen"
+      },
+      "back": {
+        "en": "Tendon: muscle to bone, inelastic. Ligament: bone to bone, elastic",
+        "bm": "Tendon: otot ke tulang, tidak kenyal. Ligamen: tulang ke tulang, kenyal"
+      }
+    },
+    {
+      "id": "bio-14-f06",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Synovial joint parts",
+        "bm": "Bahagian sendi bebas bergerak"
+      },
+      "back": {
+        "en": "Cartilage (absorbs shock), synovial membrane, synovial fluid (lubricant), ligaments",
+        "bm": "Rawan (serap hentakan), membran sinovia, bendalir sinovia (pelincir), ligamen"
+      }
+    },
+    {
+      "id": "bio-14-f07",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Three types of muscle",
+        "bm": "Tiga jenis otot"
+      },
+      "back": {
+        "en": "Skeletal (voluntary), smooth (gut walls, involuntary), cardiac (heart, never tires)",
+        "bm": "Rangka (terkawal), licin (dinding salur, luar kawal), kardium (jantung, tidak lesu)"
+      }
+    },
+    {
+      "id": "bio-14-f08",
+      "subtopicId": "bio-14-03",
+      "front": {
+        "en": "Antagonistic muscles",
+        "bm": "Otot antagonistik"
+      },
+      "back": {
+        "en": "Pairs with opposite actions; one contracts, the other relaxes (biceps/triceps)",
+        "bm": "Pasangan dengan tindakan bertentangan; satu mengecut, satu mengendur (biseps/triseps)"
+      }
+    },
+    {
+      "id": "bio-14-f09",
+      "subtopicId": "bio-14-03",
+      "front": {
+        "en": "Fish locomotion",
+        "bm": "Gerak alih ikan"
+      },
+      "back": {
+        "en": "Myotome muscles contract alternately → S-shaped body waves; fins for balance and steering",
+        "bm": "Otot miotom mengecut berselang-seli → gelombang badan berbentuk S; sirip untuk keseimbangan dan arah"
+      }
+    },
+    {
+      "id": "bio-14-f10",
+      "subtopicId": "bio-14-04",
+      "front": {
+        "en": "Musculoskeletal problems",
+        "bm": "Masalah otot rangka"
+      },
+      "back": {
+        "en": "Osteoporosis, osteoarthritis, rheumatoid arthritis, scoliosis, muscle cramp, sprain",
+        "bm": "Osteoporosis, osteoartritis, artritis reumatoid, skoliosis, kejang otot, terseliuh"
+      }
+    },
+    {
+      "id": "bio-14-f11",
+      "subtopicId": "bio-14-04",
+      "front": {
+        "en": "Keeping bones healthy",
+        "bm": "Mengekalkan tulang sihat"
+      },
+      "back": {
+        "en": "Calcium, vitamin D (sunlight), weight-bearing exercise, good posture, no smoking",
+        "bm": "Kalsium, vitamin D (cahaya matahari), senaman menampung berat, postur baik, tidak merokok"
+      }
+    },
+    {
+      "id": "bio-14-f12",
+      "subtopicId": "bio-14-01",
+      "front": {
+        "en": "How an earthworm moves",
+        "bm": "Cara cacing tanah bergerak"
+      },
+      "back": {
+        "en": "Hydrostatic skeleton: circular and longitudinal muscles squeeze fluid-filled segments; chaetae grip the soil",
+        "bm": "Rangka hidrostatik: otot membulat dan otot memanjang menekan segmen berisi bendalir; seta mencengkam tanah"
+      }
+    },
+    {
+      "id": "bio-14-f13",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Cartilage",
+        "bm": "Rawan"
+      },
+      "back": {
+        "en": "Smooth, flexible tissue at the ends of bones in joints that reduces friction and absorbs shock",
+        "bm": "Tisu licin dan fleksibel di hujung tulang pada sendi yang mengurangkan geseran dan menyerap hentakan"
+      }
+    },
+    {
+      "id": "bio-14-f14",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Hinge vs ball-and-socket joints",
+        "bm": "Sendi engsel vs sendi lesung"
+      },
+      "back": {
+        "en": "Hinge: moves in one plane (elbow, knee). Ball-and-socket: moves in all directions (shoulder, hip)",
+        "bm": "Engsel: bergerak dalam satu satah (siku, lutut). Lesung: bergerak ke semua arah (bahu, pinggul)"
+      }
+    },
+    {
+      "id": "bio-14-f15",
+      "subtopicId": "bio-14-03",
+      "front": {
+        "en": "How the arm bends and straightens",
+        "bm": "Cara lengan dibengkok dan diluruskan"
+      },
+      "back": {
+        "en": "Bend: biceps contracts, triceps relaxes. Straighten: triceps contracts, biceps relaxes",
+        "bm": "Bengkok: biseps mengecut, triseps mengendur. Lurus: triseps mengecut, biseps mengendur"
+      },
+      "tip": {
+        "en": "Muscles can only pull, never push — so they work in pairs.",
+        "bm": "Otot hanya boleh menarik, bukan menolak — jadi ia bekerja secara berpasangan."
+      }
+    },
+    {
+      "id": "bio-14-f16",
+      "subtopicId": "bio-14-02",
+      "front": {
+        "en": "Three types of joint",
+        "bm": "Tiga jenis sendi"
+      },
+      "back": {
+        "en": "Immovable (skull), slightly movable (vertebrae), freely movable (elbow, knee, shoulder, hip)",
+        "bm": "Sendi tidak bergerak (tengkorak), bergerak sedikit (vertebra), bebas bergerak (siku, lutut, bahu, pinggul)"
+      }
+    },
+    {
+      "id": "bio-14-f17",
+      "subtopicId": "bio-14-03",
+      "front": {
+        "en": "Leg muscles",
+        "bm": "Otot kaki"
+      },
+      "back": {
+        "en": "Biceps femoris bends the knee; quadriceps femoris straightens it",
+        "bm": "Biseps femoris membengkokkan lutut; kuadriseps femoris meluruskannya"
+      }
+    },
+    {
+      "id": "bio-14-f18",
+      "subtopicId": "bio-14-03",
+      "front": {
+        "en": "Bird flight muscles",
+        "bm": "Otot penerbangan burung"
+      },
+      "back": {
+        "en": "Pectoralis major pulls the wing down; pectoralis minor raises it",
+        "bm": "Pektoralis major menarik sayap ke bawah; pektoralis minor menaikkannya"
+      }
+    },
+    {
+      "id": "bio-14-f19",
+      "subtopicId": "bio-14-04",
+      "front": {
+        "en": "Rickets vs osteomalacia",
+        "bm": "Rikets vs osteomalasia"
+      },
+      "back": {
+        "en": "Both: soft bones from lack of vitamin D/calcium. Rickets in children, osteomalacia in adults",
+        "bm": "Kedua-duanya: tulang lembut akibat kekurangan vitamin D/kalsium. Rikets pada kanak-kanak, osteomalasia pada dewasa"
+      }
+    }
   ]
 }

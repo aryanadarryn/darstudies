@@ -1,37 +1,198 @@
 {
   "chapterId": "bio-01",
-  "reviewed": false,
+  "reviewed": true,
   "subtopics": {
     "bio-01-01": {
       "keyPoints": [
-        { "en": "Biology is the study of living things — their structure, function, growth, evolution and interactions.", "bm": "Biologi ialah kajian benda hidup — struktur, fungsi, pertumbuhan, evolusi dan interaksinya." },
-        { "en": "Main fields: zoology, botany, microbiology, anatomy, physiology, genetics, ecology, biochemistry, biotechnology.", "bm": "Bidang utama: zoologi, botani, mikrobiologi, anatomi, fisiologi, genetik, ekologi, biokimia, bioteknologi." },
-        { "en": "Careers: medicine, nursing, pharmacy, veterinary science, agriculture, forensics, marine biology, research.", "bm": "Kerjaya: perubatan, kejururawatan, farmasi, veterinar, pertanian, forensik, biologi marin, penyelidikan." },
-        { "en": "Biology helps solve problems: disease control (vaccines), food security (better crops), conservation of biodiversity.", "bm": "Biologi membantu menyelesaikan masalah: kawalan penyakit (vaksin), sekuriti makanan (tanaman lebih baik), pemuliharaan biodiversiti." }
+        {
+          "en": "Biology is the study of living things — their structure, function, growth, evolution and interactions.",
+          "bm": "Biologi ialah kajian benda hidup — struktur, fungsi, pertumbuhan, evolusi dan interaksinya."
+        },
+        {
+          "en": "Main fields: zoology, botany, microbiology, anatomy, physiology, genetics, ecology, biochemistry, biotechnology.",
+          "bm": "Bidang utama: zoologi, botani, mikrobiologi, anatomi, fisiologi, genetik, ekologi, biokimia, bioteknologi."
+        },
+        {
+          "en": "Careers: medicine, nursing, pharmacy, veterinary science, agriculture, forensics, marine biology, research.",
+          "bm": "Kerjaya: perubatan, kejururawatan, farmasi, veterinar, pertanian, forensik, biologi marin, penyelidikan."
+        },
+        {
+          "en": "Biology helps solve problems: disease control (vaccines), food security (better crops), conservation of biodiversity.",
+          "bm": "Biologi membantu menyelesaikan masalah: kawalan penyakit (vaksin), sekuriti makanan (tanaman lebih baik), pemuliharaan biodiversiti."
+        }
       ],
-      "example": { "question": { "en": "Name a biology career that helps solve crimes.", "bm": "Namakan kerjaya biologi yang membantu menyelesaikan jenayah." }, "answer": { "en": "Forensic scientist — analyses DNA, blood and other evidence.", "bm": "Saintis forensik — menganalisis DNA, darah dan bukti lain." } },
-      "tip": { "en": "Link each field to a real Malaysian example (MARDI, IMR, FRIM) to remember it.", "bm": "Kaitkan setiap bidang dengan contoh sebenar di Malaysia (MARDI, IMR, FRIM) untuk mengingatinya." }
+      "example": {
+        "question": {
+          "en": "Name a biology career that helps solve crimes.",
+          "bm": "Namakan kerjaya biologi yang membantu menyelesaikan jenayah."
+        },
+        "answer": {
+          "en": "Forensic scientist — analyses DNA, blood and other evidence.",
+          "bm": "Saintis forensik — menganalisis DNA, darah dan bukti lain."
+        }
+      },
+      "tip": {
+        "en": "Link each field to a real Malaysian example (MARDI, IMR, FRIM) to remember it.",
+        "bm": "Kaitkan setiap bidang dengan contoh sebenar di Malaysia (MARDI, IMR, FRIM) untuk mengingatinya."
+      }
     },
     "bio-01-02": {
       "keyPoints": [
-        { "en": "Wear personal protective equipment: lab coat, gloves, goggles, face mask and closed shoes.", "bm": "Pakai peralatan pelindung diri: kot makmal, sarung tangan, gogal, topeng muka dan kasut tertutup." },
-        { "en": "Never eat, drink or taste anything in the lab; wash hands after handling specimens.", "bm": "Jangan makan, minum atau merasa apa-apa di makmal; basuh tangan selepas mengendalikan spesimen." },
-        { "en": "Handle microorganisms in a biosafety cabinet; sterilise equipment and cultures in an autoclave.", "bm": "Kendalikan mikroorganisma dalam kabinet keselamatan biologi; sterilkan peralatan dan kultur dalam autoklaf." },
-        { "en": "Dispose of waste correctly: sharps in sharps containers, biological waste sterilised first, chemicals in labelled bottles.", "bm": "Lupuskan sisa dengan betul: objek tajam dalam bekas khas, sisa biologi disterilkan dahulu, bahan kimia dalam botol berlabel." },
-        { "en": "Report every accident, spill or breakage to the teacher immediately.", "bm": "Laporkan setiap kemalangan, tumpahan atau kerosakan kepada guru dengan segera." }
+        {
+          "en": "Wear personal protective equipment: lab coat, gloves, goggles, face mask and closed shoes.",
+          "bm": "Pakai peralatan pelindung diri: kot makmal, sarung tangan, gogal, topeng muka dan kasut tertutup."
+        },
+        {
+          "en": "Never eat, drink or taste anything in the lab; wash hands after handling specimens.",
+          "bm": "Jangan makan, minum atau merasa apa-apa di makmal; basuh tangan selepas mengendalikan spesimen."
+        },
+        {
+          "en": "Handle microorganisms in a biosafety cabinet; sterilise equipment and cultures in an autoclave.",
+          "bm": "Kendalikan mikroorganisma dalam kabinet keselamatan biologi; sterilkan peralatan dan kultur dalam autoklaf."
+        },
+        {
+          "en": "Dispose of waste correctly: sharps in sharps containers, biological waste sterilised first, chemicals in labelled bottles.",
+          "bm": "Lupuskan sisa dengan betul: objek tajam dalam bekas khas, sisa biologi disterilkan dahulu, bahan kimia dalam botol berlabel."
+        },
+        {
+          "en": "Report every accident, spill or breakage to the teacher immediately.",
+          "bm": "Laporkan setiap kemalangan, tumpahan atau kerosakan kepada guru dengan segera."
+        },
+        {
+          "en": "Never pour biological waste, chemicals that react with water, or solids into the sink; only dilute, harmless aqueous solutions may go down the sink with plenty of water.",
+          "bm": "Jangan buang sisa biologi, bahan kimia yang bertindak balas dengan air atau pepejal ke dalam sinki; hanya larutan akueus cair yang tidak berbahaya boleh dibuang ke sinki dengan banyak air."
+        }
       ],
-      "example": { "question": { "en": "A student cuts a finger on a broken slide. What should be done?", "bm": "Seorang pelajar terluka jari akibat slaid pecah. Apakah yang perlu dilakukan?" }, "answer": { "en": "Wash the wound, apply first aid, tell the teacher, and dispose of the broken glass in the sharps/glass container.", "bm": "Cuci luka, beri pertolongan cemas, beritahu guru, dan buang kaca pecah dalam bekas objek tajam/kaca." } },
-      "tip": { "en": "Treat all biological specimens as if they could carry disease.", "bm": "Anggap semua spesimen biologi seolah-olah boleh membawa penyakit." }
+      "example": {
+        "question": {
+          "en": "A student cuts a finger on a broken slide. What should be done?",
+          "bm": "Seorang pelajar terluka jari akibat slaid pecah. Apakah yang perlu dilakukan?"
+        },
+        "answer": {
+          "en": "Wash the wound, apply first aid, tell the teacher, and dispose of the broken glass in the sharps/glass container.",
+          "bm": "Cuci luka, beri pertolongan cemas, beritahu guru, dan buang kaca pecah dalam bekas objek tajam/kaca."
+        }
+      },
+      "tip": {
+        "en": "Treat all biological specimens as if they could carry disease.",
+        "bm": "Anggap semua spesimen biologi seolah-olah boleh membawa penyakit."
+      }
     },
     "bio-01-03": {
       "keyPoints": [
-        { "en": "Steps: identify the problem, form a hypothesis, plan (variables, materials, procedure), experiment, collect data, analyse, conclude, report.", "bm": "Langkah: kenal pasti masalah, bina hipotesis, rancang (pemboleh ubah, bahan, prosedur), eksperimen, kumpul data, analisis, simpul, lapor." },
-        { "en": "Manipulated variable: what you change. Responding: what you measure. Constant: what you keep the same.", "bm": "Dimanipulasikan: yang diubah. Bergerak balas: yang diukur. Dimalarkan: yang ditetapkan." },
-        { "en": "A control set-up lets you compare and prove the effect is due to the manipulated variable.", "bm": "Susunan kawalan membolehkan perbandingan dan membuktikan kesan disebabkan pemboleh ubah dimanipulasikan." },
-        { "en": "Present data in tables and graphs; repeat the experiment to improve reliability.", "bm": "Bentangkan data dalam jadual dan graf; ulang eksperimen untuk meningkatkan kebolehpercayaan." }
+        {
+          "en": "Tables record data in order. Column headings carry units: manipulated variable in the LEFT column, responding variable in the RIGHT column.",
+          "bm": "Jadual merekod data secara sistematik. Tajuk lajur mesti ada unit: pemboleh ubah dimanipulasikan di lajur KIRI, pemboleh ubah bergerak balas di lajur KANAN."
+        },
+        {
+          "en": "Line graph: manipulated variable on the horizontal (x) axis, responding variable on the vertical (y) axis, uniform scales, points marked with ×. Title: \"Graph of (responding) against (manipulated)\".",
+          "bm": "Graf garis: pemboleh ubah dimanipulasikan pada paksi mendatar (x), bergerak balas pada paksi menegak (y), skala seragam, titik ditanda dengan ×. Tajuk: \"Graf (bergerak balas) melawan (dimanipulasikan)\"."
+        },
+        {
+          "en": "Bar chart: separate vertical bars of equal width, used to compare categories (e.g. number of students with each blood group).",
+          "bm": "Carta bar (carta palang): palang menegak yang tidak bercantum dan sama lebar, untuk membandingkan kategori (cth. bilangan murid bagi setiap kumpulan darah)."
+        },
+        {
+          "en": "Histogram: shows the frequency of grouped data (e.g. height in class intervals); bars have equal width and NO gaps between them.",
+          "bm": "Histogram: menunjukkan kekerapan data berkumpulan (cth. ketinggian mengikut sela kelas); palang sama lebar dan TIADA jarak antara palang."
+        },
+        {
+          "en": "Biological drawing: large and accurate, sharp pencil (no colour or pen), no artistic shading, clear continuous lines, straight label lines without arrowheads that do not cross, a title and the magnification.",
+          "bm": "Lukisan biologi: besar dan tepat, pensel tajam (bukan pensel warna atau pen), tidak berlorek, garisan jelas dan berterusan, garis label lurus tanpa kepala anak panah dan tidak bersilang, ada tajuk dan pembesaran."
+        },
+        {
+          "en": "Magnification = length of drawing ÷ length of specimen (same units). Plan drawing shows outlines of tissues only; detailed drawing shows the individual cells.",
+          "bm": "Pembesaran = panjang lukisan ÷ panjang spesimen (unit sama). Lukisan pelan menunjukkan garis bentuk struktur sahaja; lukisan terperinci menunjukkan sel-sel dalam struktur."
+        },
+        {
+          "en": "Planes: sagittal (left and right), frontal (front and back), transverse (upper and lower). Sections: cross section (keratan rentas) and longitudinal section (keratan membujur).",
+          "bm": "Satah: sagital (kiri dan kanan), frontal (depan dan belakang), melintang (atas dan bawah). Keratan: keratan rentas dan keratan membujur."
+        },
+        {
+          "en": "Directions: anterior (front), posterior (back), dorsal (upper side of the body), ventral (lower side), superior (towards the head), inferior (towards the feet), lateral (away from the midline).",
+          "bm": "Arah: anterior (depan), posterior (belakang), dorsal (bahagian atas jasad), ventral (bahagian bawah jasad), superior (ke arah kepala), inferior (ke arah kaki), lateral (jauh dari garisan tengah)."
+        }
       ],
-      "example": { "question": { "en": "Write a hypothesis on how temperature affects enzyme activity.", "bm": "Tulis hipotesis tentang kesan suhu terhadap aktiviti enzim." }, "answer": { "en": "Enzyme activity increases as temperature increases up to the optimum temperature.", "bm": "Aktiviti enzim bertambah apabila suhu meningkat sehingga suhu optimum." } },
-      "tip": { "en": "Graph: manipulated variable on the x-axis, responding variable on the y-axis.", "bm": "Graf: pemboleh ubah dimanipulasikan pada paksi-x, bergerak balas pada paksi-y." }
+      "keywords": [
+        {
+          "term": {
+            "en": "Histogram",
+            "bm": "Histogram"
+          },
+          "meaning": {
+            "en": "Bar graph of frequencies of grouped data, with no gaps between bars.",
+            "bm": "Graf palang bagi kekerapan data berkumpulan, tanpa jarak antara palang."
+          }
+        },
+        {
+          "term": {
+            "en": "Sagittal plane",
+            "bm": "Satah sagital"
+          },
+          "meaning": {
+            "en": "Divides the body into left and right parts.",
+            "bm": "Membahagikan tubuh kepada bahagian kiri dan kanan."
+          }
+        },
+        {
+          "term": {
+            "en": "Magnification",
+            "bm": "Pembesaran"
+          },
+          "meaning": {
+            "en": "Length of drawing divided by length of specimen.",
+            "bm": "Panjang lukisan dibahagi panjang spesimen."
+          }
+        }
+      ],
+      "example": {
+        "question": {
+          "en": "A leaf 4 cm long is drawn 12 cm long. State the magnification.",
+          "bm": "Sehelai daun sepanjang 4 cm dilukis sepanjang 12 cm. Nyatakan pembesarannya."
+        },
+        "answer": {
+          "en": "12 ÷ 4 = ×3",
+          "bm": "12 ÷ 4 = ×3"
+        }
+      },
+      "tip": {
+        "en": "Label lines: ruler-straight, no arrowheads, never crossing. Outlines: freehand, never with a ruler.",
+        "bm": "Garis label: lurus, tiada kepala anak panah, tidak bersilang. Garis bentuk spesimen: tangan bebas, jangan guna pembaris."
+      }
+    },
+    "bio-01-04": {
+      "keyPoints": [
+        {
+          "en": "Steps: identify the problem, form a hypothesis, plan (variables, materials, procedure), experiment, collect data, analyse, conclude, report.",
+          "bm": "Langkah: kenal pasti masalah, bina hipotesis, rancang (pemboleh ubah, bahan, prosedur), eksperimen, kumpul data, analisis, simpul, lapor."
+        },
+        {
+          "en": "Manipulated variable: what you change. Responding: what you measure. Constant: what you keep the same.",
+          "bm": "Dimanipulasikan: yang diubah. Bergerak balas: yang diukur. Dimalarkan: yang ditetapkan."
+        },
+        {
+          "en": "A control set-up lets you compare and prove the effect is due to the manipulated variable.",
+          "bm": "Susunan kawalan membolehkan perbandingan dan membuktikan kesan disebabkan pemboleh ubah dimanipulasikan."
+        },
+        {
+          "en": "Present data in tables and graphs; repeat the experiment to improve reliability.",
+          "bm": "Bentangkan data dalam jadual dan graf; ulang eksperimen untuk meningkatkan kebolehpercayaan."
+        }
+      ],
+      "example": {
+        "question": {
+          "en": "Write a hypothesis on how temperature affects enzyme activity.",
+          "bm": "Tulis hipotesis tentang kesan suhu terhadap aktiviti enzim."
+        },
+        "answer": {
+          "en": "Enzyme activity increases as temperature increases up to the optimum temperature.",
+          "bm": "Aktiviti enzim bertambah apabila suhu meningkat sehingga suhu optimum."
+        }
+      },
+      "tip": {
+        "en": "Graph: manipulated variable on the x-axis, responding variable on the y-axis.",
+        "bm": "Graf: pemboleh ubah dimanipulasikan pada paksi-x, bergerak balas pada paksi-y."
+      }
     }
   }
 }

@@ -1,20 +1,209 @@
 {
   "chapterId": "chem-02",
   "cards": [
-    { "id": "chem-02-f01", "subtopicId": "chem-02-01", "front": { "en": "Kinetic theory of matter", "bm": "Teori kinetik jirim" }, "back": { "en": "Matter is made of tiny particles that are always moving; heating increases their kinetic energy", "bm": "Jirim terdiri daripada zarah halus yang sentiasa bergerak; pemanasan menambah tenaga kinetiknya" } },
-    { "id": "chem-02-f02", "subtopicId": "chem-02-01", "front": { "en": "Three types of particles", "bm": "Tiga jenis zarah" }, "back": { "en": "Atoms (Na), molecules (H₂O), ions (Na⁺, Cl⁻)", "bm": "Atom (Na), molekul (H₂O), ion (Na⁺, Cl⁻)" } },
-    { "id": "chem-02-f03", "subtopicId": "chem-02-01", "front": { "en": "Solid, liquid, gas arrangement", "bm": "Susunan pepejal, cecair, gas" }, "back": { "en": "Solid: closely packed, vibrate. Liquid: close, move past each other. Gas: far apart, move fast randomly", "bm": "Pepejal: rapat, bergetar. Cecair: rapat, bergerak melepasi satu sama lain. Gas: berjauhan, bergerak laju secara rawak" } },
-    { "id": "chem-02-f04", "subtopicId": "chem-02-01", "front": { "en": "Melting point", "bm": "Takat lebur" }, "back": { "en": "Constant temperature at which a solid turns into a liquid", "bm": "Suhu malar ketika pepejal bertukar menjadi cecair" } },
-    { "id": "chem-02-f05", "subtopicId": "chem-02-02", "front": { "en": "Rutherford's discovery", "bm": "Penemuan Rutherford" }, "back": { "en": "Tiny, dense, positively charged nucleus (gold foil experiment)", "bm": "Nukleus kecil, tumpat dan bercas positif (eksperimen kerajang emas)" } },
-    { "id": "chem-02-f06", "subtopicId": "chem-02-02", "front": { "en": "Bohr's model", "bm": "Model Bohr" }, "back": { "en": "Electrons move around the nucleus in fixed shells", "bm": "Elektron bergerak mengelilingi nukleus dalam petala tetap" } },
-    { "id": "chem-02-f07", "subtopicId": "chem-02-02", "front": { "en": "Thomson and Chadwick", "bm": "Thomson dan Chadwick" }, "back": { "en": "Thomson discovered the electron; Chadwick discovered the neutron", "bm": "Thomson menemui elektron; Chadwick menemui neutron" } },
-    { "id": "chem-02-f08", "subtopicId": "chem-02-03", "front": { "en": "Proton number vs nucleon number", "bm": "Nombor proton vs nombor nukleon" }, "back": { "en": "Z = protons; A = protons + neutrons; neutrons = A − Z", "bm": "Z = proton; A = proton + neutron; neutron = A − Z" } },
-    { "id": "chem-02-f09", "subtopicId": "chem-02-03", "front": { "en": "Standard atomic notation", "bm": "Tatatanda atom piawai" }, "back": { "en": "ᴬ_Z X — nucleon number top, proton number bottom", "bm": "ᴬ_Z X — nombor nukleon di atas, nombor proton di bawah" } },
-    { "id": "chem-02-f10", "subtopicId": "chem-02-03", "front": { "en": "Valence electrons", "bm": "Elektron valens" }, "back": { "en": "Electrons in the outermost shell — they decide chemical properties", "bm": "Elektron di petala paling luar — menentukan sifat kimia" } },
-    { "id": "chem-02-f11", "subtopicId": "chem-02-04", "front": { "en": "Isotopes", "bm": "Isotop" }, "back": { "en": "Same proton number, different neutron number; same chemical properties", "bm": "Nombor proton sama, bilangan neutron berbeza; sifat kimia sama" } },
-    { "id": "chem-02-f12", "subtopicId": "chem-02-04", "front": { "en": "Uses of isotopes", "bm": "Kegunaan isotop" }, "back": { "en": "C-14 dating, Co-60 radiotherapy, I-131 thyroid, Na-24 pipe leaks, P-32 plant studies, U-235 nuclear fuel", "bm": "C-14 penentuan usia, Co-60 radioterapi, I-131 tiroid, Na-24 kebocoran paip, P-32 kajian tumbuhan, U-235 bahan api nuklear" } },
-    { "id": "chem-02-f13", "subtopicId": "chem-02-01", "front": { "en": "Diffusion", "bm": "Resapan" }, "back": { "en": "Particles spread from a region of high concentration to low concentration; fastest in gases", "bm": "Zarah meresap dari kawasan berkepekatan tinggi ke rendah; paling cepat dalam gas" }, "example": { "en": "Perfume smell spreads across a room; purple KMnO₄ spreads through water.", "bm": "Bau minyak wangi tersebar di bilik; KMnO₄ ungu meresap dalam air." } },
-    { "id": "chem-02-f14", "subtopicId": "chem-02-01", "front": { "en": "Flat part of a heating curve", "bm": "Bahagian mendatar lengkung pemanasan" }, "back": { "en": "Temperature stays constant during melting or boiling: heat is absorbed to overcome the forces between particles", "bm": "Suhu tetap semasa melebur atau mendidih: haba diserap untuk mengatasi daya tarikan antara zarah" }, "tip": { "en": "Plateau = change of state.", "bm": "Bahagian mendatar = perubahan keadaan jirim." } },
-    { "id": "chem-02-f15", "subtopicId": "chem-02-03", "front": { "en": "Electron arrangement of calcium (Z = 20)", "bm": "Susunan elektron kalsium (Z = 20)" }, "back": { "en": "2.8.8.2 — so it has 2 valence electrons", "bm": "2.8.8.2 — jadi ia mempunyai 2 elektron valens" }, "tip": { "en": "Fill shells 2, 8, 8 … for the first 20 elements.", "bm": "Isi petala 2, 8, 8 … bagi 20 unsur pertama." } }
+    {
+      "id": "chem-02-f01",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Kinetic theory of matter",
+        "bm": "Teori kinetik jirim"
+      },
+      "back": {
+        "en": "Matter is made of tiny particles that are always moving; heating increases their kinetic energy",
+        "bm": "Jirim terdiri daripada zarah halus yang sentiasa bergerak; pemanasan menambah tenaga kinetiknya"
+      }
+    },
+    {
+      "id": "chem-02-f02",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Three types of particles",
+        "bm": "Tiga jenis zarah"
+      },
+      "back": {
+        "en": "Atoms (Na), molecules (H₂O), ions (Na⁺, Cl⁻)",
+        "bm": "Atom (Na), molekul (H₂O), ion (Na⁺, Cl⁻)"
+      }
+    },
+    {
+      "id": "chem-02-f03",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Solid, liquid, gas arrangement",
+        "bm": "Susunan pepejal, cecair, gas"
+      },
+      "back": {
+        "en": "Solid: closely packed, vibrate. Liquid: close, move past each other. Gas: far apart, move fast randomly",
+        "bm": "Pepejal: rapat, bergetar. Cecair: rapat, bergerak melepasi satu sama lain. Gas: berjauhan, bergerak laju secara rawak"
+      }
+    },
+    {
+      "id": "chem-02-f04",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Melting point",
+        "bm": "Takat lebur"
+      },
+      "back": {
+        "en": "Constant temperature at which a solid turns into a liquid",
+        "bm": "Suhu malar ketika pepejal bertukar menjadi cecair"
+      }
+    },
+    {
+      "id": "chem-02-f05",
+      "subtopicId": "chem-02-02",
+      "front": {
+        "en": "Rutherford's discovery",
+        "bm": "Penemuan Rutherford"
+      },
+      "back": {
+        "en": "Tiny, dense, positively charged nucleus (gold foil experiment)",
+        "bm": "Nukleus kecil, tumpat dan bercas positif (eksperimen kerajang emas)"
+      }
+    },
+    {
+      "id": "chem-02-f06",
+      "subtopicId": "chem-02-02",
+      "front": {
+        "en": "Bohr's model",
+        "bm": "Model Bohr"
+      },
+      "back": {
+        "en": "Electrons move around the nucleus in fixed shells",
+        "bm": "Elektron bergerak mengelilingi nukleus dalam petala tetap"
+      }
+    },
+    {
+      "id": "chem-02-f07",
+      "subtopicId": "chem-02-02",
+      "front": {
+        "en": "Thomson and Chadwick",
+        "bm": "Thomson dan Chadwick"
+      },
+      "back": {
+        "en": "Thomson discovered the electron; Chadwick discovered the neutron",
+        "bm": "Thomson menemui elektron; Chadwick menemui neutron"
+      }
+    },
+    {
+      "id": "chem-02-f08",
+      "subtopicId": "chem-02-03",
+      "front": {
+        "en": "Proton number vs nucleon number",
+        "bm": "Nombor proton vs nombor nukleon"
+      },
+      "back": {
+        "en": "Z = protons; A = protons + neutrons; neutrons = A − Z",
+        "bm": "Z = proton; A = proton + neutron; neutron = A − Z"
+      }
+    },
+    {
+      "id": "chem-02-f09",
+      "subtopicId": "chem-02-03",
+      "front": {
+        "en": "Standard atomic notation",
+        "bm": "Tatatanda atom piawai"
+      },
+      "back": {
+        "en": "ᴬ_Z X — nucleon number top, proton number bottom",
+        "bm": "ᴬ_Z X — nombor nukleon di atas, nombor proton di bawah"
+      }
+    },
+    {
+      "id": "chem-02-f10",
+      "subtopicId": "chem-02-03",
+      "front": {
+        "en": "Valence electrons",
+        "bm": "Elektron valens"
+      },
+      "back": {
+        "en": "Electrons in the outermost shell — they decide chemical properties",
+        "bm": "Elektron di petala paling luar — menentukan sifat kimia"
+      }
+    },
+    {
+      "id": "chem-02-f11",
+      "subtopicId": "chem-02-04",
+      "front": {
+        "en": "Isotopes",
+        "bm": "Isotop"
+      },
+      "back": {
+        "en": "Same proton number, different neutron number; same chemical properties",
+        "bm": "Nombor proton sama, bilangan neutron berbeza; sifat kimia sama"
+      }
+    },
+    {
+      "id": "chem-02-f12",
+      "subtopicId": "chem-02-04",
+      "front": {
+        "en": "Uses of isotopes",
+        "bm": "Kegunaan isotop"
+      },
+      "back": {
+        "en": "C-14 dating, Co-60 radiotherapy, I-131 thyroid, Na-24 pipe leaks, P-32 plant studies, U-235 nuclear fuel",
+        "bm": "C-14 penentuan usia, Co-60 radioterapi, I-131 tiroid, Na-24 kebocoran paip, P-32 kajian tumbuhan, U-235 bahan api nuklear"
+      }
+    },
+    {
+      "id": "chem-02-f13",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Diffusion",
+        "bm": "Resapan"
+      },
+      "back": {
+        "en": "Particles spread from a region of high concentration to low concentration; fastest in gases",
+        "bm": "Zarah meresap dari kawasan berkepekatan tinggi ke rendah; paling cepat dalam gas"
+      },
+      "example": {
+        "en": "Perfume smell spreads across a room; purple KMnO₄ spreads through water.",
+        "bm": "Bau minyak wangi tersebar di bilik; KMnO₄ ungu meresap dalam air."
+      }
+    },
+    {
+      "id": "chem-02-f14",
+      "subtopicId": "chem-02-01",
+      "front": {
+        "en": "Flat part of a heating curve",
+        "bm": "Bahagian mendatar lengkung pemanasan"
+      },
+      "back": {
+        "en": "Temperature stays constant during melting or boiling: heat is absorbed to overcome the forces between particles",
+        "bm": "Suhu tetap semasa melebur atau mendidih: haba diserap untuk mengatasi daya tarikan antara zarah"
+      },
+      "tip": {
+        "en": "Plateau = change of state.",
+        "bm": "Bahagian mendatar = perubahan keadaan jirim."
+      }
+    },
+    {
+      "id": "chem-02-f15",
+      "subtopicId": "chem-02-03",
+      "front": {
+        "en": "Electron arrangement of calcium (Z = 20)",
+        "bm": "Susunan elektron kalsium (Z = 20)"
+      },
+      "back": {
+        "en": "2.8.8.2 — so it has 2 valence electrons",
+        "bm": "2.8.8.2 — jadi ia mempunyai 2 elektron valens"
+      },
+      "tip": {
+        "en": "Fill shells 2, 8, 8 … for the first 20 elements.",
+        "bm": "Isi petala 2, 8, 8 … bagi 20 unsur pertama."
+      }
+    },
+    {
+      "id": "chem-02-f16",
+      "subtopicId": "chem-02-03",
+      "front": {
+        "en": "Standard representation ᴬ_Z X",
+        "bm": "Perwakilan piawai ᴬ_Z X"
+      },
+      "back": {
+        "en": "A = nucleon number, Z = proton number, neutrons = A − Z",
+        "bm": "A = nombor nukleon, Z = nombor proton, neutron = A − Z"
+      }
+    }
   ]
 }

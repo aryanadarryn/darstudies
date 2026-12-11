@@ -247,12 +247,55 @@
     }
   },
   {
+    "id": "phy-momentum-conserve",
+    "subtopicId": "phy-02-05",
+    "latex": "m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2",
+    "name": {
+      "en": "Principle of conservation of momentum",
+      "bm": "Prinsip keabadian momentum"
+    },
+    "symbols": [
+      {
+        "symbol": "m₁, m₂",
+        "meaning": {
+          "en": "masses of the objects",
+          "bm": "jisim objek"
+        },
+        "unit": "kg"
+      },
+      {
+        "symbol": "u₁, u₂",
+        "meaning": {
+          "en": "velocities before",
+          "bm": "halaju sebelum"
+        },
+        "unit": "m s⁻¹"
+      },
+      {
+        "symbol": "v₁, v₂",
+        "meaning": {
+          "en": "velocities after",
+          "bm": "halaju selepas"
+        },
+        "unit": "m s⁻¹"
+      }
+    ],
+    "whenToUse": {
+      "en": "Collisions and explosions in a closed system with no external force.",
+      "bm": "Perlanggaran dan letupan dalam sistem tertutup tanpa daya luar."
+    },
+    "commonMistake": {
+      "en": "Ignoring direction: velocities in opposite directions need opposite signs.",
+      "bm": "Mengabaikan arah: halaju dalam arah bertentangan perlu tanda bertentangan."
+    }
+  },
+  {
     "id": "phy-fma",
     "subtopicId": "phy-02-06",
     "latex": "F = ma",
     "name": {
       "en": "Newton's second law",
-      "bm": "Hukum gerakan Newton kedua"
+      "bm": "Hukum Gerakan Newton Kedua"
     },
     "symbols": [
       {
@@ -330,6 +373,41 @@
     "commonMistake": {
       "en": "A ball that bounces back reverses velocity — v has the opposite sign to u.",
       "bm": "Bola yang melantun balik bertukar arah — v berlawanan tanda dengan u."
+    }
+  },
+  {
+    "id": "phy-impulsive-force",
+    "subtopicId": "phy-02-07",
+    "latex": "F = \\dfrac{mv - mu}{t}",
+    "name": {
+      "en": "Impulsive force",
+      "bm": "Daya impuls"
+    },
+    "symbols": [
+      {
+        "symbol": "F",
+        "meaning": {
+          "en": "impulsive force",
+          "bm": "daya impuls"
+        },
+        "unit": "N"
+      },
+      {
+        "symbol": "t",
+        "meaning": {
+          "en": "time of impact",
+          "bm": "masa hentaman"
+        },
+        "unit": "s"
+      }
+    ],
+    "whenToUse": {
+      "en": "A large force acting for a short time, e.g. kicking a ball or a car crash.",
+      "bm": "Daya besar yang bertindak dalam masa yang singkat, cth. menendang bola atau kemalangan kereta."
+    },
+    "commonMistake": {
+      "en": "Forgetting that a longer impact time gives a smaller force (airbags, crumple zones).",
+      "bm": "Terlupa bahawa masa hentaman yang lebih lama memberi daya yang lebih kecil (beg udara, zon remuk)."
     }
   },
   {
@@ -412,6 +490,57 @@
     "commonMistake": {
       "en": "Using height above the surface instead of distance from the CENTRE (r = R + h).",
       "bm": "Menggunakan ketinggian dari permukaan dan bukan jarak dari PUSAT (r = R + h)."
+    }
+  },
+  {
+    "id": "phy-centripetal",
+    "subtopicId": "phy-03-01",
+    "latex": "F = \\dfrac{mv^2}{r}, \\quad a = \\dfrac{v^2}{r}",
+    "name": {
+      "en": "Centripetal force",
+      "bm": "Daya memusat"
+    },
+    "symbols": [
+      {
+        "symbol": "F",
+        "meaning": {
+          "en": "centripetal force (towards the centre)",
+          "bm": "daya memusat (ke arah pusat)"
+        },
+        "unit": "N"
+      },
+      {
+        "symbol": "v",
+        "meaning": {
+          "en": "linear speed",
+          "bm": "laju linear"
+        },
+        "unit": "m s⁻¹"
+      },
+      {
+        "symbol": "r",
+        "meaning": {
+          "en": "radius of the circle",
+          "bm": "jejari bulatan"
+        },
+        "unit": "m"
+      },
+      {
+        "symbol": "a",
+        "meaning": {
+          "en": "centripetal acceleration",
+          "bm": "pecutan memusat"
+        },
+        "unit": "m s⁻²"
+      }
+    ],
+    "whenToUse": {
+      "en": "Circular motion; for a satellite or planet, set mv²/r equal to GMm/r².",
+      "bm": "Gerakan membulat; bagi satelit atau planet, samakan mv²/r dengan GMm/r²."
+    },
+    "commonMistake": {
+      "en": "Treating centripetal force as an extra force — it is the resultant (e.g. gravity for a satellite).",
+      "bm": "Menganggap daya memusat sebagai daya tambahan — ia ialah daya yang bertindak ke arah pusat (cth. daya graviti bagi satelit)."
     }
   },
   {
@@ -505,6 +634,49 @@
       "bm": "Perubahan keadaan (melebur, mendidih) pada suhu malar."
     },
     "toolId": "heat-calc"
+  },
+  {
+    "id": "phy-pt-ml",
+    "subtopicId": "phy-04-03",
+    "latex": "Pt = mL",
+    "name": {
+      "en": "Electrical heating and latent heat",
+      "bm": "Pemanasan elektrik dan haba pendam"
+    },
+    "symbols": [
+      {
+        "symbol": "P",
+        "meaning": {
+          "en": "power of the heater",
+          "bm": "kuasa pemanas"
+        },
+        "unit": "W"
+      },
+      {
+        "symbol": "t",
+        "meaning": {
+          "en": "time",
+          "bm": "masa"
+        },
+        "unit": "s"
+      },
+      {
+        "symbol": "L",
+        "meaning": {
+          "en": "specific latent heat",
+          "bm": "haba pendam tentu"
+        },
+        "unit": "J kg⁻¹"
+      }
+    ],
+    "whenToUse": {
+      "en": "An immersion heater melts ice or boils water at constant temperature.",
+      "bm": "Pemanas rendam meleburkan ais atau mendidihkan air pada suhu malar."
+    },
+    "commonMistake": {
+      "en": "Using the whole mass of ice instead of only the mass that melted.",
+      "bm": "Menggunakan jumlah jisim ais dan bukan jisim yang melebur sahaja."
+    }
   },
   {
     "id": "phy-boyle",
@@ -927,6 +1099,39 @@
     "commonMistake": {
       "en": "Volume must be in dm³: divide cm³ by 1000.",
       "bm": "Isi padu mesti dalam dm³: bahagi cm³ dengan 1000."
+    }
+  },
+  {
+    "id": "chem-n-mv",
+    "subtopicId": "chem-06-05",
+    "latex": "n = \\dfrac{MV}{1000}",
+    "name": {
+      "en": "Moles of solute from molarity",
+      "bm": "Bilangan mol zat terlarut daripada kemolaran"
+    },
+    "symbols": [
+      {
+        "symbol": "M",
+        "meaning": {
+          "en": "molarity (mol dm⁻³)",
+          "bm": "kemolaran (mol dm⁻³)"
+        }
+      },
+      {
+        "symbol": "V",
+        "meaning": {
+          "en": "volume of solution (cm³)",
+          "bm": "isi padu larutan (cm³)"
+        }
+      }
+    ],
+    "whenToUse": {
+      "en": "The volume is given in cm³ (e.g. from a burette or pipette).",
+      "bm": "Isi padu diberi dalam cm³ (cth. daripada buret atau pipet)."
+    },
+    "commonMistake": {
+      "en": "Forgetting to divide by 1000 when V is in cm³.",
+      "bm": "Terlupa membahagi dengan 1000 apabila V dalam cm³."
     }
   },
   {
@@ -1639,12 +1844,55 @@
     }
   },
   {
+    "id": "phy-kepler-gm",
+    "subtopicId": "phy-03-02",
+    "latex": "T^2 = \\dfrac{4\\pi^2}{GM}\\, r^3",
+    "name": {
+      "en": "Kepler's Third Law from Newton's law",
+      "bm": "Hukum Kepler Ketiga daripada hukum Newton"
+    },
+    "symbols": [
+      {
+        "symbol": "T",
+        "meaning": {
+          "en": "orbital period",
+          "bm": "tempoh orbit"
+        },
+        "unit": "s"
+      },
+      {
+        "symbol": "r",
+        "meaning": {
+          "en": "orbital radius",
+          "bm": "jejari orbit"
+        },
+        "unit": "m"
+      },
+      {
+        "symbol": "M",
+        "meaning": {
+          "en": "mass of the central body",
+          "bm": "jisim jasad pusat"
+        },
+        "unit": "kg"
+      }
+    ],
+    "whenToUse": {
+      "en": "Finding the mass of the Sun or Earth, or the period of a satellite.",
+      "bm": "Mencari jisim Matahari atau Bumi, atau tempoh satelit."
+    },
+    "commonMistake": {
+      "en": "Using the satellite's mass for M — M is the mass of the body being orbited.",
+      "bm": "Menggunakan jisim satelit sebagai M — M ialah jisim jasad yang diorbit."
+    }
+  },
+  {
     "id": "phy-orbital-speed",
     "subtopicId": "phy-03-03",
     "latex": "v = \\sqrt{\\dfrac{GM}{r}}",
     "name": {
       "en": "Orbital speed",
-      "bm": "Laju orbit"
+      "bm": "Laju linear satelit"
     },
     "symbols": [
       {
@@ -2005,6 +2253,33 @@
       "bm": "Bagi H₂SO₄, [H⁺] ialah dua kali kepekatan asid."
     },
     "toolId": "ph-scale"
+  },
+  {
+    "id": "chem-poh",
+    "subtopicId": "chem-06-02",
+    "latex": "\\text{pOH} = -\\log[\\text{OH}^-], \\quad \\text{pH} + \\text{pOH} = 14",
+    "name": {
+      "en": "pOH of a solution",
+      "bm": "pOH larutan"
+    },
+    "symbols": [
+      {
+        "symbol": "[OH⁻]",
+        "meaning": {
+          "en": "concentration of hydroxide ions (mol dm⁻³)",
+          "bm": "kepekatan ion hidroksida (mol dm⁻³)"
+        },
+        "unit": "mol dm⁻³"
+      }
+    ],
+    "whenToUse": {
+      "en": "Finding the pH of an alkali from its hydroxide ion concentration (at 25 °C).",
+      "bm": "Mencari pH alkali daripada kepekatan ion hidroksida (pada 25 °C)."
+    },
+    "commonMistake": {
+      "en": "Using −log[OH⁻] as the pH. That gives pOH; pH = 14 − pOH.",
+      "bm": "Menggunakan −log[OH⁻] sebagai pH. Itu ialah pOH; pH = 14 − pOH."
+    }
   },
   {
     "id": "chem-g-conc",
